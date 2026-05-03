@@ -9,6 +9,8 @@ graph = {
     'H': [] 
 } 
 
+# Initializing empty set
+
 visited = set()
 
 def dfs(visited, graph, node):
