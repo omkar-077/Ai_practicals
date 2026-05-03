@@ -18,5 +18,7 @@ def dfs(visited, graph, node):
         for neighbor in graph[node]:
             dfs(visited, graph, neighbor)
 
+# output
+
 print("DFS Traversal :")
 dfs(visited, graph, "A")
